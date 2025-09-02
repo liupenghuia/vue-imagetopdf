@@ -4,7 +4,7 @@ import ImageToPdf from './components/ImageToPdf.vue'
 
 <template>
 	<div>
-		<h1>多图片转 PDF</h1>
+		<h1>penguin's多图片转 PDF</h1>
 		<ImageToPdf />
 	</div>
 </template>
